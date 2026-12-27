@@ -82165,7 +82165,7 @@ A.akY.prototype={
 $0(){return A.GQ(A.dW("https://www.instagram.com/bellpadelclub/",0,null),B.ij)},
 $S:0}
 A.QU.prototype={
-F(a){var s,r=this,q=null,p=r.d,o=p?B.bZ:B.S,n=p?B.z:B.m,m=A.R("Club de p\xe1del\nen construcci\xf3n.",q,q,q,A.cv(q,q,B.n,q,q,q,q,q,q,q,q,p?68:40,q,q,B.aE,q,1.02,!0,q,-1.5,q,q,q,q,q,q),o),l=A.R("\xa1Sumate a la familia! Reserv\xe1 tu cancha con se\xf1a, divid\xed el pago con tus amigos y llev\xe1 tus estad\xedsticas partido a partido.",q,q,q,A.cv(q,q,B.hB,q,q,q,q,q,q,q,q,p?19:16,q,q,q,q,1.45,!0,q,q,q,q,q,q,q,q),o),k=p?B.cv:B.mN,j=t.p,i=A.aD(A.b([B.SM,B.As,new A.fF(m,100,q),B.j1,new A.fF(l,200,q),B.fO,new A.fF(A.Ou(k,A.b([new A.nM("Reservar cancha",r.e,!0,q),new A.nM("Seguinos en Instagram",new A.ajU(),!1,q)],j),12,12),300,q)],j),n,B.h,B.j)
+F(a){var s,r=this,q=null,p=r.d,o=p?B.bZ:B.S,n=p?B.z:B.m,m=A.R("Tu pr\xf3ximo\nclub de p\xe1del.",q,q,q,A.cv(q,q,B.n,q,q,q,q,q,q,q,q,p?68:40,q,q,B.aE,q,1.02,!0,q,-1.5,q,q,q,q,q,q),o),l=A.R("\xa1Sumate a la familia! Reserv\xe1 tu cancha con se\xf1a, divid\xed el pago con tus amigos y llev\xe1 tus estad\xedsticas partido a partido.",q,q,q,A.cv(q,q,B.hB,q,q,q,q,q,q,q,q,p?19:16,q,q,q,q,1.45,!0,q,q,q,q,q,q,q,q),o),k=p?B.cv:B.mN,j=t.p,i=A.aD(A.b([B.SM,B.As,new A.fF(m,100,q),B.j1,new A.fF(l,200,q),B.fO,new A.fF(A.Ou(k,A.b([new A.nM("Reservar cancha",r.e,!0,q),new A.nM("Seguinos en Instagram",new A.ajU(),!1,q)],j),12,12),300,q)],j),n,B.h,B.j)
 n=p?1.05:1.25
 s=new A.Ho(n,A.x1(r.c,new A.ajV(r),q),q)
 n=p?60:28
@@ -82299,7 +82299,7 @@ A.akG.prototype={
 $0(){return A.GQ(A.dW("https://www.google.com/maps/search/?api=1&query=City+Bell+Camino+Belgrano+461+y+462",0,null),B.ij)},
 $S:0}
 A.QK.prototype={
-F(a){return B.XT}}
+F(a){return B.XU}}
 A.Gs.prototype={
 l(){var s=this,r=s.cb$
 if(r!=null)r.I(s.gjA())
@@ -88081,8 +88081,8 @@ B.XC=new A.aJ("Con luz",null,null,null,null,null,null,null)
 B.Gi=new A.cO(1,B.a_,B.XC,null)
 B.AT=new A.a8(!0,B.n,null,null,null,null,18,B.R,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aV=new A.C2(2,"ellipsis")
-B.XU=new A.aJ("Bell Padel Club",null,B.AT,null,B.aV,null,null,null)
-B.Gj=new A.cO(1,B.a_,B.XU,null)
+B.XT=new A.aJ("Bell Padel Club",null,B.AT,null,B.aV,null,null,null)
+B.Gj=new A.cO(1,B.a_,B.XT,null)
 B.aM=new A.jA(700)
 B.b7=new A.a8(!0,null,null,null,null,null,null,B.aM,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.XR=new A.aJ("Punto de oro",null,B.b7,null,null,null,null,null)
@@ -90326,7 +90326,7 @@ B.XQ=new A.aJ("Intercambiar jugadores de equipo",null,null,null,null,null,null,n
 B.Wi=new A.a8(!0,B.dA,null,null,null,null,18,null,null,null,null,null,null,null,null,null,null,B.j6,null,null,null,null,null,null,null,null)
 B.XS=new A.aJ("Esperando que empiece un partido\u2026",null,B.Wi,null,null,null,null,null)
 B.WL=new A.a8(!0,B.eq,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XT=new A.aJ("\xa9 Bell Padel Club \xb7 Club de p\xe1del en construcci\xf3n",null,B.WL,B.S,null,null,null,null)
+B.XU=new A.aJ("\xa9 Bell Padel Club \xb7 City Bell",null,B.WL,B.S,null,null,null,null)
 B.XV=new A.aJ("Ahora pag\xe1s",null,B.AW,null,null,null,null,null)
 B.W3=new A.a8(!0,B.n,null,null,null,null,22,B.R,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.XW=new A.aJ("@bellpadelclub",null,B.W3,null,null,null,null,null)
